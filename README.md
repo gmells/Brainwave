@@ -42,13 +42,13 @@ Follow these steps to set up the project locally on your machine.
 Make sure you have the following installed on your machine:
 
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
+- [Node.js](https://nodejs.org/en) 20.19 or newer (Vite 8 needs it)
 - [npm](https://www.npmjs.com/) (Node Package Manager)
 
 **Cloning the Repository**
 
 ```bash
-https://github.com/gmells/Brainwave.git
+git clone https://github.com/gmells/Brainwave.git
 cd Brainwave
 ```
 
@@ -67,3 +67,11 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
+
+**Other commands**
+
+```bash
+npm run build    # production build into dist/
+npm run preview  # serve the production build locally
+npm run lint     # ESLint, zero warnings allowed
+```
